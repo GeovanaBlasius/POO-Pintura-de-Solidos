@@ -1,9 +1,9 @@
 public class Cubo {
 
-    public static final double PRECO1 = 101.90;
-    public static final double PRECO2 = 212.45;
-    public static final double PRECO3 = 345.56;
-    public static final double LATA_LITROS = 18;
+    public final double PRECO1 = 101.90;
+    public final double PRECO2 = 212.45;
+    public final double PRECO3 = 345.56;
+    public final double LATA_LITROS = 18;
 
     private double lado;
     private double rendimento;

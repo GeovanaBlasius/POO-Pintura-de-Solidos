@@ -1,8 +1,8 @@
 public class Cone {
-    // Constantes
-    public static final double PI = 3.14;
-    public static final double RENDIMENTO = 3.45; // m² por litro
-    public static final double LATA_LITROS = 18;
+
+    public final double PI = 3.14;
+    public final double RENDIMENTO = 3.45; // m² por litro
+    public final double LATA_LITROS = 18;
 
     public static final double PRECO1 = 238.90;
     public static final double PRECO2 = 467.98;
@@ -86,11 +86,9 @@ public class Cone {
         StringBuilder sb = new StringBuilder();
         sb.append("– Cone\n");
 
-        // Raio
         if (r % 1 == 0) sb.append("Raio: ").append((int) r).append("\n");
         else sb.append("Raio: ").append(r).append("\n");
 
-        // Altura
         if (h % 1 == 0) sb.append("Altura: ").append((int) h).append("\n");
         else sb.append("Altura: ").append(h).append("\n");
 
